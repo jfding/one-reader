@@ -1,0 +1,12 @@
+[package]
+name = "one-reader"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+crossterm = "0.29.0"
+image = "0.25.1"
+rusttype = "0.9.3"
+bytemuck = "1.16.0"
+base64 = "0.22.0"
+rand = "0.8"

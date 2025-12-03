@@ -1,0 +1,11 @@
+Hello, this is a test file for the one-reader application.
+
+This application displays one character at a time, rendered as an image using a specified font.
+
+You can use the following controls:
+- SPACE to pause/resume
+- + to increase speed
+- - to decrease speed
+- q to quit
+
+Enjoy reading!
